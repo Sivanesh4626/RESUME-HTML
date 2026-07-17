@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Resume Builder</title>
+</head>
+
+<body>
+
+<header>
+
+    <h1 align="center">Resume Builder</h1>
+
+    <h2 align="center">SIVANESH</h2>
+
+    <h3 align="center">Computer Science and Engineering Student</h3>
+
+    <hr>
+
+    <p>
+        This form allows candidates to submit their resume details.
+        The browser performs all validation automatically using HTML5.
+        After successful validation, clicking <b>Send My Details</b>
+        opens your default mail application.
+    </p>
+
+</header>
+
+<hr>
+
+<form action="mailto:hr@example.com"
+      method="get"
+      enctype="text/plain">
+
+<fieldset>
+
+<legend><b>Candidate Details</b></legend>
+
+<p>
+
+<label for="name"><b>Full Name</b></label><br>
+
+<input
+type="text"
+id="name"
+name="Full Name"
+placeholder="Enter your full name"
+required>
+
+</p>
+
+<p>
+
+<label for="email"><b>Email Address</b></label><br>
+
+<input
+type="email"
+id="email"
+name="Email"
+placeholder="example@gmail.com"
+required>
+
+</p>
+
+<p>
+
+<label for="phone"><b>Phone Number</b></label><br>
+
+<input
+type="tel"
+id="phone"
+name="Phone Number"
+pattern="[0-9]{10}"
+placeholder="Enter 10-digit mobile number"
+required>
+
+</p>
+
+<p>
+
+<label for="college"><b>College Name</b></label><br>
+
+<input
+type="text"
+id="college"
+name="College"
+value="Kumaraguru College of Technology"
+required>
+
+</p>
+
+<p>
+
+<label for="department"><b>Department</b></label><br>
+
+<input
+type="text"
+id="department"
+name="Department"
+value="Computer Science and Engineering"
+required>
+
+</p>
+
+<p>
+
+<label for="year"><b>Year of Study</b></label><br>
+
+<select id="year" name="Year">
+
+<option>First Year</option>
+
+<option selected>Second Year</option>
+
+<option>Third Year</option>
+
+<option>Final Year</option>
+
+</select>
+
+</p>
+
+<p>
+
+<label for="cgpa"><b>Current CGPA</b></label><br>
+
+<input
+type="text"
+id="cgpa"
+name="CGPA"
+placeholder="Enter CGPA">
+
+</p>
+
+<p>
+
+<label for="skill"><b>Primary Skill</b></label><br>
+
+<input
+type="text"
+id="skill"
+name="Skill"
+list="skilllist"
+placeholder="Choose a skill"
+required>
+
+<datalist id="skilllist">
+
+<option value="Java">
+
+<option value="Python">
+
+<option value="HTML">
+
+<option value="SQL">
+
+<option value="React">
+
+<option value="Machine Learning">
+
+<option value="Artificial Intelligence">
+
+<option value="Git & GitHub">
+
+<option value="Data Structures">
+
+<option value="Problem Solving">
+
+</datalist>
+
+</p>
+
+<p>
+
+<label for="projects"><b>Academic Project</b></label><br>
+
+<input
+type="text"
+id="projects"
+name="Project"
+placeholder="Enter your project title">
+
+</p>
+
+<p>
+
+<label for="experience"><b>Experience Description</b></label><br>
+
+<textarea
+id="experience"
+name="Experience"
+rows="7"
+cols="50"
+minlength="20"
+required
+placeholder="Describe your internship, project work, hackathons or technical experience..."></textarea>
+
+</p>
+
+<p>
+
+<label for="career"><b>Career Objective</b></label><br>
+
+<textarea
+id="career"
+name="Career Objective"
+rows="5"
+cols="50"
+minlength="20"
+required
+placeholder="Write your career objective..."></textarea>
+
+</p>
+
+<p>
+
+<label><b>Declaration</b></label><br>
+
+<input
+type="checkbox"
+required>
+
+I hereby declare that the information provided above is true to the best of my knowledge.
+
+</p>
+
+<p>
+
+<button type="submit">
+Send My Details
+</button>
+
+&nbsp;&nbsp;
+
+<button type="reset">
+Clear Form
+</button>
+
+</p>
+
+</fieldset>
+
+</form>
+
+<hr>
+
+<footer>
+
+<h3>Instructions</h3>
+
+<ul>
+
+<li>All mandatory fields must be completed.</li>
+
+<li>Email should be entered in a valid format.</li>
+
+<li>Phone number must contain exactly 10 digits.</li>
+
+<li>Select a skill from the suggested list or enter your own.</li>
+
+<li>The Experience and Career Objective fields require at least 20 characters.</li>
+
+<li>After clicking <b>Send My Details</b>, your default mail application will open with all the entered information.</li>
+
+</ul>
+
+<hr>
+
+<p align="center">
+
+Created Using Pure HTML5
+
+</p>
+
+<p align="center">
+
+No CSS | No JavaScript
+
+</p>
+
+</footer>
+
+</body>
+
+</html>
